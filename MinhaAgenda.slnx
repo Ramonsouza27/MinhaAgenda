@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/business-rules.md" />
+    <File Path="docs/decisions.md" />
+    <File Path="docs/project-overview.md" />
+  </Folder>
+  <Folder Name="/Root/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/MinhaAgenda.Api/MinhaAgenda.Api.csproj" />
+    <Project Path="src/MinhaAgenda.Application/MinhaAgenda.Application.csproj" />
+    <Project Path="src/MinhaAgenda.Domain/MinhaAgenda.Domain.csproj" />
+    <Project Path="src/MinhaAgenda.Infrastructure/MinhaAgenda.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MinhaAgenda.Tests/MinhaAgenda.Tests.csproj" />
+  </Folder>
+</Solution>
